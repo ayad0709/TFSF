@@ -1,0 +1,38 @@
+TETOUAN FILM SCHOOL FESTIVAL — PROGRAM PAGE EDITING GUIDE
+
+The full 2026 schedule is in program.html. The page uses ordinary HTML <details> elements, so every event remains visible and editable in Bootstrap Studio.
+
+EDIT AN EVENT
+1. Open program.html.
+2. Find the appropriate section with an ID such as day-2026-12-07.
+3. Select a .schedule-event component.
+4. Edit the visible time, type, title, venue, description, venue information, and accessibility information.
+
+LIVE STATUS DATA
+Each .schedule-event has these editable data attributes:
+- data-start="2026-12-07T20:00:00+01:00"
+- data-end="2026-12-07T22:00:00+01:00"
+- data-kind="screening" (or event, learning, talk)
+- data-title="Opening Film: The Coast of Dreams"
+- data-venue="Cultural Center Iklyle"
+
+Keep the ISO date/time format and the +01:00 Tetouan time offset. program.js uses these values to display “Now showing”, “Happening now”, and “Next screening”.
+
+ADD AN EVENT
+Duplicate an existing .schedule-event inside the correct .schedule-events container, then update all visible text and data attributes. No JavaScript edit is required.
+
+DAY NAVIGATION
+The five links in .program-day-nav point to day-2026-12-07 through day-2026-12-11. Keep these IDs aligned with each .schedule-day data-program-date value.
+
+FILES
+- program.html: schedule content
+- assets/css/program.css: programme layout and responsive styling
+- assets/js/program.js: live indicators and active-day navigation
+- assets/js/site.js: shared smooth scrolling and navigation accessibility
+
+There is intentionally no programme search or filter interface.
+
+
+VENUE RULE
+- Use "Cinéma Espagnol" for every event with data-kind="screening".
+- Use "Cultural Center Iklyle" for workshops, masterclasses, talks, ceremonies, and all other festival activities.

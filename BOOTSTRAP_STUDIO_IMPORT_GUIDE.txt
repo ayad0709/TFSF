@@ -1,0 +1,31 @@
+BOOTSTRAP STUDIO IMPORT AND EDITING GUIDE
+
+RECOMMENDED IMPORT
+1. Extract the ZIP before importing.
+2. Open Bootstrap Studio and create a blank Bootstrap 5 design.
+3. Use File > Import HTML and select index.html first.
+4. Allow Bootstrap Studio to import linked stylesheets, scripts, images, and local Bootstrap files.
+5. Import the remaining public HTML pages.
+6. Import component-library.html and starter-page.html last.
+
+REUSABLE COMPONENTS
+The header and footer are repeated intentionally because this is a portable static project. After import:
+- Select the complete header and choose Convert to Component.
+- Name it Global Header.
+- Repeat for the footer and optional mobile navigation.
+- Use Linked Components across pages so future edits propagate.
+
+EDITING ORDER
+- Global colors and spacing: assets/css/style.css, :root block
+- Bootstrap Studio helper classes: assets/css/editor-friendly.css
+- Final refinements and advanced components: assets/css/pro-plus.css
+- Interactions: assets/js/site.js
+
+PAGE WORKFLOW
+- Use starter-page.html for new pages.
+- Copy reusable blocks from component-library.html.
+- Preserve IDs used by navigation and JavaScript.
+- Do not rename data-* attributes unless you update site.js.
+
+EXPORT
+Keep the asset folder structure unchanged. Export with relative paths. The project needs no build process and can be hosted on any standard static web server.

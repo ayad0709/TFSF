@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1020" role="img" aria-labelledby="title desc">
+<title id="title">Tetouan Film School Festival 2024 archive poster</title>
+<desc id="desc">Editable abstract poster artwork for the 2024 festival archive.</desc>
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4c84d3"/><stop offset="1" stop-color="#d4a853"/></linearGradient>
+  <radialGradient id="r" cx="75%" cy="20%" r="70%"><stop stop-color="#d4a853" stop-opacity=".58"/><stop offset="1" stop-color="#0c111a" stop-opacity="0"/></radialGradient>
+  <pattern id="p" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0v64" fill="none" stroke="#fff" stroke-opacity=".065"/></pattern>
+</defs>
+<rect width="720" height="1020" fill="#0c111a"/>
+<rect width="720" height="1020" fill="url(#r)"/>
+<rect width="720" height="1020" fill="url(#p)"/>
+<circle cx="565" cy="225" r="172" fill="none" stroke="url(#g)" stroke-width="54" opacity=".9"/>
+<circle cx="565" cy="225" r="76" fill="#0c111a" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+<path d="M-80 760L465 215l335 335-545 545z" fill="url(#g)" opacity=".92"/>
+<path d="M72 74h210" stroke="#d4a853" stroke-width="8"/>
+<text x="72" y="132" fill="#f5f5f7" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="700" letter-spacing="3">TETOUAN</text>
+<text x="72" y="170" fill="#f5f5f7" font-family="Arial,Helvetica,sans-serif" font-size="22" letter-spacing="2">FILM SCHOOL FESTIVAL</text>
+<text x="66" y="590" fill="#f5f5f7" font-family="Georgia,serif" font-size="220" font-weight="700">2024</text>
+<text x="72" y="676" fill="#f5f5f7" font-family="Arial,Helvetica,sans-serif" font-size="24" letter-spacing="5">ARCHIVE EDITION</text>
+<text x="72" y="920" fill="#f5f5f7" font-family="Arial,Helvetica,sans-serif" font-size="19" letter-spacing="2">TETOUAN · MOROCCO</text>
+<text x="72" y="958" fill="#f5f5f7" fill-opacity=".72" font-family="Arial,Helvetica,sans-serif" font-size="15">Replace with the official edition poster when available</text>
+</svg>

@@ -1,0 +1,22 @@
+FORM INTEGRATION GUIDE
+
+The included newsletter, contact, film submission, and workshop forms are interface demonstrations. They validate input, provide accessible feedback, and may store drafts locally, but they do not send information to a server.
+
+SUPPORTED INTEGRATION PATTERN
+site.js dispatches a custom browser event named:
+  tfsf:valid-form-submit
+
+The event detail contains:
+- type: newsletter, contact, submission, or workshop
+- form: the submitted HTML form element
+- data: a plain object of submitted values
+
+Connect your preferred service by listening for that event, or set a real action and method on each form and remove the demo submit handler from site.js.
+
+BEFORE PUBLISHING
+- Add a secure HTTPS endpoint.
+- Add server-side validation and anti-spam protection.
+- Do not rely on the hidden honeypot alone.
+- Add a privacy notice and retention policy.
+- Never store sensitive applicant data only in browser localStorage.
+- Test confirmation, failure, duplicate submission, and offline states.

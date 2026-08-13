@@ -1,0 +1,411 @@
+/* ============================================================
+   CINEMATIC INTERNAL PAGE BANNERS
+   Bootstrap Studio friendly: text and decorative labels remain
+   normal editable HTML elements. Landing hero is intentionally
+   unchanged.
+   ============================================================ */
+
+/* Restrained page atmospheres. Gold remains the primary identity. */
+.page-about      { --banner-rgb: 78, 181, 178; --banner-deep: #0d171b; }
+.page-program    { --banner-rgb: 115, 104, 223; --banner-deep: #141321; }
+.page-selections { --banner-rgb: 199, 83, 111; --banner-deep: #1a1017; }
+.page-jury       { --banner-rgb: 212, 168, 83; --banner-deep: #18150f; }
+.page-submit     { --banner-rgb: 71, 172, 168; --banner-deep: #0d191c; }
+.page-workshops  { --banner-rgb: 153, 99, 219; --banner-deep: #151222; }
+.page-resources  { --banner-rgb: 104, 164, 99; --banner-deep: #121a14; }
+.page-partners   { --banner-rgb: 76, 132, 211; --banner-deep: #101722; }
+.page-contact    { --banner-rgb: 70, 173, 169; --banner-deep: #0e191d; }
+.page-archive    { --banner-rgb: 190, 138, 74; --banner-deep: #1a1510; }
+
+body:is(
+  .page-about,
+  .page-program,
+  .page-selections,
+  .page-jury,
+  .page-submit,
+  .page-workshops,
+  .page-resources,
+  .page-partners,
+  .page-contact,
+  .page-archive
+) .page-header {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  min-height: clamp(470px, 55vh, 545px);
+  align-items: center;
+  overflow: hidden;
+  padding: calc(var(--header-height) + 4.25rem) 0 4rem;
+  border-bottom: 1px solid rgba(255, 255, 255, .075);
+  background:
+    linear-gradient(112deg, rgba(var(--banner-rgb), .13) 0%, transparent 42%),
+    linear-gradient(122deg, #08090e 0%, var(--banner-deep) 58%, #08090e 100%);
+  box-shadow: inset 0 -80px 110px rgba(0, 0, 0, .18);
+  text-align: left;
+}
+
+/* Fine cinematic grid, vignette and film-strip edge. */
+body:is(
+  .page-about,
+  .page-program,
+  .page-selections,
+  .page-jury,
+  .page-submit,
+  .page-workshops,
+  .page-resources,
+  .page-partners,
+  .page-contact,
+  .page-archive
+) .page-header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background:
+    linear-gradient(rgba(255, 255, 255, .022) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, .022) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(5,5,8,.35), transparent 42%, rgba(5,5,8,.16) 72%, rgba(5,5,8,.48)),
+    radial-gradient(ellipse at center, transparent 18%, rgba(5, 5, 8, .22) 76%, rgba(5, 5, 8, .48) 100%);
+  background-size: 72px 72px, 72px 72px, auto, auto;
+  pointer-events: none;
+}
+
+/* Oversized outlined section word anchors the composition. */
+body:is(
+  .page-about,
+  .page-program,
+  .page-selections,
+  .page-jury,
+  .page-submit,
+  .page-workshops,
+  .page-resources,
+  .page-partners,
+  .page-contact,
+  .page-archive
+) .page-header::after {
+  content: attr(data-section);
+  position: absolute;
+  z-index: -1;
+  right: clamp(.75rem, 3.5vw, 3.75rem);
+  bottom: -.055em;
+  max-width: 88vw;
+  overflow: hidden;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(255, 255, 255, .047);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: clamp(5.4rem, 11.5vw, 10.2rem);
+  font-weight: 800;
+  line-height: .74;
+  letter-spacing: -.075em;
+  text-align: right;
+  text-transform: uppercase;
+  white-space: nowrap;
+  pointer-events: none;
+  user-select: none;
+}
+
+body:is(
+  .page-about,
+  .page-program,
+  .page-selections,
+  .page-jury,
+  .page-submit,
+  .page-workshops,
+  .page-resources,
+  .page-partners,
+  .page-contact,
+  .page-archive
+) .page-header-shell {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  width: min(calc(100% - 3rem), var(--max-width));
+  margin: 0 auto;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  gap: 0;
+}
+
+body:is(
+  .page-about,
+  .page-program,
+  .page-selections,
+  .page-jury,
+  .page-submit,
+  .page-workshops,
+  .page-resources,
+  .page-partners,
+  .page-contact,
+  .page-archive
+) .page-header-content {
+  position: relative;
+  z-index: 2;
+  width: auto;
+  max-width: 790px;
+  margin: 0;
+  padding: 0;
+}
+
+body:is(
+  .page-about,
+  .page-program,
+  .page-selections,
+  .page-jury,
+  .page-submit,
+  .page-workshops,
+  .page-resources,
+  .page-partners,
+  .page-contact,
+  .page-archive
+) .page-header-content::before {
+  content: "";
+  display: block;
+  width: 62px;
+  height: 2px;
+  margin-bottom: 1.3rem;
+  border-radius: 999px;
+  background: var(--gold-gradient);
+  box-shadow: 0 0 20px rgba(212, 168, 83, .32);
+}
+
+body:is(
+  .page-about,
+  .page-program,
+  .page-selections,
+  .page-jury,
+  .page-submit,
+  .page-workshops,
+  .page-resources,
+  .page-partners,
+  .page-contact,
+  .page-archive
+) .page-header .breadcrumbs {
+  display: inline-flex;
+  width: fit-content;
+  max-width: 100%;
+  justify-content: flex-start;
+  align-items: center;
+  gap: .62rem;
+  margin-bottom: 1.2rem;
+  padding: .5rem .76rem;
+  border: 1px solid rgba(255, 255, 255, .085);
+  border-radius: 999px;
+  background: rgba(7, 8, 14, .35);
+  box-shadow: inset 0 1px rgba(255, 255, 255, .025);
+  color: rgba(188, 190, 203, .76);
+  backdrop-filter: blur(10px);
+}
+
+body:is(
+  .page-about,
+  .page-program,
+  .page-selections,
+  .page-jury,
+  .page-submit,
+  .page-workshops,
+  .page-resources,
+  .page-partners,
+  .page-contact,
+  .page-archive
+) .page-header .breadcrumbs a:hover,
+body:is(
+  .page-about,
+  .page-program,
+  .page-selections,
+  .page-jury,
+  .page-submit,
+  .page-workshops,
+  .page-resources,
+  .page-partners,
+  .page-contact,
+  .page-archive
+) .page-header .breadcrumbs a:focus-visible {
+  color: var(--accent-light);
+}
+
+body:is(
+  .page-about,
+  .page-program,
+  .page-selections,
+  .page-jury,
+  .page-submit,
+  .page-workshops,
+  .page-resources,
+  .page-partners,
+  .page-contact,
+  .page-archive
+) .page-header .section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: .6rem;
+  margin-bottom: .95rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  -webkit-text-fill-color: currentColor;
+  color: var(--accent-light);
+  font-size: .66rem;
+  font-weight: 700;
+  letter-spacing: .2em;
+  line-height: 1;
+}
+
+body:is(
+  .page-about,
+  .page-program,
+  .page-selections,
+  .page-jury,
+  .page-submit,
+  .page-workshops,
+  .page-resources,
+  .page-partners,
+  .page-contact,
+  .page-archive
+) .page-header .section-label::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  flex: 0 0 auto;
+  border: 1px solid rgba(255, 255, 255, .4);
+  border-radius: 50%;
+  background: rgb(var(--banner-rgb));
+  box-shadow: 0 0 0 5px rgba(var(--banner-rgb), .085), 0 0 18px rgba(var(--banner-rgb), .25);
+}
+
+body:is(
+  .page-about,
+  .page-program,
+  .page-selections,
+  .page-jury,
+  .page-submit,
+  .page-workshops,
+  .page-resources,
+  .page-partners,
+  .page-contact,
+  .page-archive
+) .page-header h1 {
+  max-width: 850px;
+  margin: 0 0 1.15rem;
+  font-size: clamp(3.35rem, 6.2vw, 5.8rem);
+  line-height: .97;
+  letter-spacing: -.043em;
+  text-wrap: balance;
+  text-shadow: 0 12px 38px rgba(0, 0, 0, .25);
+}
+
+body:is(
+  .page-about,
+  .page-program,
+  .page-selections,
+  .page-jury,
+  .page-submit,
+  .page-workshops,
+  .page-resources,
+  .page-partners,
+  .page-contact,
+  .page-archive
+) .page-header p {
+  max-width: 680px;
+  margin: 0;
+  color: #c0c2cd;
+  font-size: clamp(1rem, 1.5vw, 1.17rem);
+  line-height: 1.72;
+  text-wrap: pretty;
+}
+
+/* Text-led banners intentionally contain no decorative picture or film-reel motif. */
+
+@media (prefers-reduced-motion: no-preference) {
+  body:is(.page-about,.page-program,.page-selections,.page-jury,.page-submit,.page-workshops,.page-resources,.page-partners,.page-contact,.page-archive) .page-header-content {
+    animation: internalBannerContent .72s cubic-bezier(.2,.7,.2,1) both;
+  }
+  @keyframes internalBannerContent {
+    from { opacity: 0; transform: translateY(18px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+@media (max-width: 1020px) {
+  body:is(.page-about,.page-program,.page-selections,.page-jury,.page-submit,.page-workshops,.page-resources,.page-partners,.page-contact,.page-archive) .page-header-shell {
+    gap: 0;
+  }
+}
+
+@media (max-width: 820px) {
+  body:is(.page-about,.page-program,.page-selections,.page-jury,.page-submit,.page-workshops,.page-resources,.page-partners,.page-contact,.page-archive) .page-header {
+    min-height: 435px;
+    padding: calc(var(--header-height) + 3.45rem) 0 3.35rem;
+  }
+  body:is(.page-about,.page-program,.page-selections,.page-jury,.page-submit,.page-workshops,.page-resources,.page-partners,.page-contact,.page-archive) .page-header-shell {
+    width: min(calc(100% - 2rem), var(--max-width));
+    grid-template-columns: minmax(0, 1fr);
+  }
+  body:is(.page-about,.page-program,.page-selections,.page-jury,.page-submit,.page-workshops,.page-resources,.page-partners,.page-contact,.page-archive) .page-header::after {
+    right: .6rem;
+    font-size: clamp(4.8rem, 19vw, 7.6rem);
+    -webkit-text-stroke-color: rgba(255, 255, 255, .033);
+  }
+}
+
+@media (max-width: 560px) {
+  body:is(.page-about,.page-program,.page-selections,.page-jury,.page-submit,.page-workshops,.page-resources,.page-partners,.page-contact,.page-archive) .page-header {
+    min-height: 405px;
+    padding: calc(var(--header-height) + 2.8rem) 0 2.8rem;
+  }
+  body:is(.page-about,.page-program,.page-selections,.page-jury,.page-submit,.page-workshops,.page-resources,.page-partners,.page-contact,.page-archive) .page-header-content::before {
+    width: 46px;
+    margin-bottom: 1rem;
+  }
+  body:is(.page-about,.page-program,.page-selections,.page-jury,.page-submit,.page-workshops,.page-resources,.page-partners,.page-contact,.page-archive) .page-header .breadcrumbs {
+    gap: .42rem;
+    margin-bottom: .95rem;
+    padding: .43rem .62rem;
+    font-size: .59rem;
+    letter-spacing: .05em;
+  }
+  body:is(.page-about,.page-program,.page-selections,.page-jury,.page-submit,.page-workshops,.page-resources,.page-partners,.page-contact,.page-archive) .page-header .section-label {
+    margin-bottom: .8rem;
+    font-size: .58rem;
+  }
+  body:is(.page-about,.page-program,.page-selections,.page-jury,.page-submit,.page-workshops,.page-resources,.page-partners,.page-contact,.page-archive) .page-header h1 {
+    margin-bottom: .95rem;
+    font-size: clamp(2.7rem, 12.8vw, 3.9rem);
+  }
+  body:is(.page-about,.page-program,.page-selections,.page-jury,.page-submit,.page-workshops,.page-resources,.page-partners,.page-contact,.page-archive) .page-header p {
+    max-width: 94%;
+    font-size: .97rem;
+    line-height: 1.63;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-header,
+  .page-header::before,
+  .page-header::after,
+  .page-header-content {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+@media print {
+  body.page-program .page-header {
+    min-height: auto;
+    padding: 1.2cm 0 .6cm;
+    border: 0;
+    background: #fff !important;
+    box-shadow: none;
+  }
+  body.page-program .page-header::before,
+  body.page-program .page-header::after,
+  body.page-program .page-header-content::before,
+  body.page-program .page-header .breadcrumbs,
+  body.page-program .page-header .section-label { display: none !important; }
+  body.page-program .page-header-shell,
+  body.page-program .page-header-content {
+    display: block;
+    width: 100%;
+    max-width: none;
+    padding: 0;
+  }
+}

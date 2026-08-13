@@ -1,0 +1,29 @@
+FESTIVAL ARCHIVE PAGE — EDITING GUIDE
+========================================
+
+PAGE
+- archive.html
+
+PAGE-SPECIFIC ASSETS
+- assets/css/archive.css
+- assets/js/archive.js
+- assets/img/archive/poster-2020.svg through poster-2025.svg
+
+EDITING AN EDITION
+1. In Bootstrap Studio, locate the <details class="archive-edition"> component for the year.
+2. Edit the year, theme, summary, statistics, selections, winners, jury, and photo captions directly.
+3. Replace the SVG in assets/img/archive/ with the official poster, or change the <img src> path.
+4. Replace each remote archive photo with a local optimized JPG/WebP and update its alt text.
+5. Duplicate an archive-edition component to add another year, then update its id to edition-YYYY.
+6. Add a matching year link in the archive-year-nav element with data-archive-year="YYYY".
+
+DATA NOTE
+The supplied historical titles, credits, names, and figures are editable demonstration content. Verify and replace them with official festival records before public publication.
+
+ACCESSIBILITY
+- Keep meaningful poster and photograph alt text.
+- Keep each edition as a native <details>/<summary> pair.
+- Keep heading IDs unique after duplicating a year.
+
+NO SEARCH INTERFACE
+The archive intentionally uses year navigation and expandable editions. No search bar is included.

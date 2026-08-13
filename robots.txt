@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Add your production sitemap URL after replacing the domain in sitemap.xml.

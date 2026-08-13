@@ -1,0 +1,363 @@
+/* ============================================================
+   PARTNERS PAGE — REFINED PARTNER DIRECTORY
+   Bootstrap Studio friendly: every logo, title and description
+   remains directly editable in partners.html.
+   ============================================================ */
+
+.page-partners .partners-hero .page-header-content {
+  max-width: 780px;
+}
+
+.page-partners .partners-intro {
+  padding: clamp(3.5rem, 7vw, 6rem) 0;
+}
+
+.page-partners .partners-intro-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(300px, .75fr);
+  gap: clamp(2rem, 6vw, 6rem);
+  align-items: end;
+}
+
+.page-partners .partners-intro-inner .section-title {
+  max-width: 720px;
+  margin-bottom: 0;
+}
+
+.page-partners .partners-intro-inner > p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.page-partners .partners-list {
+  padding: clamp(4rem, 8vw, 7rem) 0;
+}
+
+.page-partners .partner-category-section + .partner-category-section {
+  margin-top: clamp(4.5rem, 8vw, 7rem);
+}
+
+.page-partners .partner-category-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  padding-bottom: 1.1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.page-partners .partner-category-heading h2 {
+  margin: .35rem 0 0;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  line-height: 1.2;
+}
+
+/* Partner card ------------------------------------------------ */
+.page-partners .simple-partner-card {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  min-height: 100%;
+  overflow: hidden;
+  flex-direction: column;
+  padding: .65rem;
+  border: 1px solid rgba(255, 255, 255, .075);
+  border-radius: var(--radius-lg);
+  background:
+    linear-gradient(145deg, rgba(19, 19, 29, .98), rgba(10, 10, 16, .98));
+  box-shadow: 0 16px 42px rgba(0, 0, 0, .2);
+  transform: translateZ(0);
+  transition:
+    transform .35s cubic-bezier(.2, .75, .25, 1),
+    border-color .35s ease,
+    box-shadow .35s ease;
+}
+
+/* Fine gold edge across the top keeps the card connected to the site identity. */
+.page-partners .simple-partner-card::before {
+  content: '';
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  left: 14%;
+  width: 72%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(232, 192, 110, .8), transparent);
+  opacity: .38;
+  transform: scaleX(.55);
+  transform-origin: center;
+  transition: opacity .35s ease, transform .35s ease;
+}
+
+/* Soft internal halo, separate from the external testimonial-style glow. */
+.page-partners .simple-partner-card::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  top: -70px;
+  right: -70px;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(212, 168, 83, .14), transparent 68%);
+  opacity: 0;
+  transform: scale(.72);
+  transition: opacity .35s ease, transform .45s cubic-bezier(.2, .75, .25, 1);
+  pointer-events: none;
+}
+
+.page-partners .simple-partner-card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(212, 168, 83, .3);
+  box-shadow:
+    0 22px 55px rgba(0, 0, 0, .4),
+    0 0 22px rgba(212, 168, 83, .24),
+    0 0 48px rgba(212, 168, 83, .08);
+}
+
+.page-partners .simple-partner-card:hover::before {
+  opacity: 1;
+  transform: scaleX(1);
+}
+
+.page-partners .simple-partner-card:hover::after {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Inset stage gives every real or placeholder logo a consistent presentation. */
+.page-partners .simple-partner-logo {
+  position: relative;
+  display: grid;
+  min-height: 142px;
+  overflow: hidden;
+  place-items: center;
+  padding: 1.35rem;
+  border: 1px solid rgba(255, 255, 255, .055);
+  border-radius: calc(var(--radius-lg) - 7px);
+  background:
+    radial-gradient(circle at 50% 12%, rgba(212, 168, 83, .065), transparent 58%),
+    rgba(255, 255, 255, .018);
+  transition: border-color .35s ease, background-color .35s ease;
+}
+
+.page-partners .simple-partner-logo::after {
+  content: '';
+  position: absolute;
+  right: 1rem;
+  bottom: 0;
+  left: 1rem;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(212, 168, 83, .16), transparent);
+}
+
+.page-partners .simple-partner-logo img {
+  display: block;
+  width: min(100%, 240px);
+  height: 82px;
+  object-fit: contain;
+  opacity: .82;
+  filter: grayscale(100%) saturate(.55);
+  transform: scale(.97);
+  transition:
+    opacity .35s ease,
+    filter .35s ease,
+    transform .45s cubic-bezier(.2, .75, .25, 1);
+}
+
+.page-partners .simple-partner-card:hover .simple-partner-logo {
+  border-color: rgba(212, 168, 83, .14);
+  background-color: rgba(255, 255, 255, .026);
+}
+
+.page-partners .simple-partner-card:hover .simple-partner-logo img {
+  opacity: 1;
+  filter: grayscale(0%) saturate(1);
+  transform: scale(1.035);
+}
+
+.page-partners .simple-partner-content {
+  position: relative;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 1.45rem 1.15rem 1.35rem;
+}
+
+.page-partners .simple-partner-content h3 {
+  margin: 0 0 .8rem;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(1.08rem, 1.5vw, 1.22rem);
+  line-height: 1.32;
+  text-wrap: balance;
+}
+
+.page-partners .simple-partner-content h3::after {
+  content: '';
+  display: block;
+  width: 34px;
+  height: 1px;
+  margin-top: .78rem;
+  background: linear-gradient(90deg, var(--accent), rgba(212, 168, 83, .08));
+  opacity: .55;
+  transition: width .35s ease, opacity .35s ease;
+}
+
+.page-partners .simple-partner-card:hover .simple-partner-content h3::after {
+  width: 52px;
+  opacity: .9;
+}
+
+.page-partners .simple-partner-content p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: .86rem;
+  line-height: 1.68;
+}
+
+/* Partnership call to action --------------------------------- */
+.page-partners .simple-partner-cta {
+  padding: clamp(4rem, 8vw, 6.5rem) 0;
+}
+
+.page-partners .simple-partner-cta-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2.5rem;
+  padding: clamp(2rem, 5vw, 3.5rem);
+  border: 1px solid rgba(212, 168, 83, .22);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, rgba(212, 168, 83, .08), rgba(16, 16, 24, .92));
+}
+
+.page-partners .simple-partner-cta-inner h2 {
+  margin: .45rem 0 .65rem;
+  font-size: clamp(1.9rem, 4vw, 3rem);
+}
+
+.page-partners .simple-partner-cta-inner p {
+  max-width: 650px;
+  margin: 0;
+  color: var(--text-secondary);
+  line-height: 1.75;
+}
+
+.page-partners .simple-partner-cta-inner .btn {
+  flex: 0 0 auto;
+}
+
+@media (max-width: 991.98px) {
+  .page-partners .partners-intro-inner {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .page-partners .simple-partner-cta-inner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .page-partners .partner-category-heading {
+    margin-bottom: 1.5rem;
+  }
+
+  .page-partners .simple-partner-card {
+    padding: .55rem;
+  }
+
+  .page-partners .simple-partner-logo {
+    min-height: 126px;
+  }
+
+  .page-partners .simple-partner-logo img {
+    height: 72px;
+  }
+
+  .page-partners .simple-partner-content {
+    padding: 1.25rem 1rem 1.2rem;
+  }
+
+  .page-partners .simple-partner-cta-inner .btn {
+    width: 100%;
+  }
+}
+
+@media (hover: none) {
+  .page-partners .simple-partner-logo img {
+    opacity: 1;
+    filter: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-partners .simple-partner-card,
+  .page-partners .simple-partner-card::before,
+  .page-partners .simple-partner-card::after,
+  .page-partners .simple-partner-logo,
+  .page-partners .simple-partner-logo img,
+  .page-partners .simple-partner-content h3::after {
+    transition: none;
+  }
+
+  .page-partners .simple-partner-card:hover {
+    transform: none;
+  }
+}
+
+/* Official local partner marks and optional website links. */
+.page-partners a.simple-partner-card {
+  color: var(--text-primary);
+  text-decoration: none;
+}
+.page-partners a.simple-partner-card:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 5px;
+  border-color: rgba(212,168,83,.65);
+}
+.page-partners .simple-partner-logo {
+  min-height: 150px;
+  padding: 1.25rem;
+  border-bottom-color: rgba(15,15,24,.12);
+  background:
+    radial-gradient(circle at 50% 25%, rgba(212,168,83,.08), transparent 48%),
+    #f4f2ed;
+}
+.page-partners .simple-partner-card[data-logo-theme="dark"] .simple-partner-logo {
+  border-bottom-color: rgba(255,255,255,.08);
+  background:
+    radial-gradient(circle at 50% 25%, rgba(212,168,83,.12), transparent 45%),
+    #11121a;
+}
+.page-partners .simple-partner-logo img {
+  width: min(100%, 250px);
+  max-height: 96px;
+  object-fit: contain;
+  opacity: 1;
+  filter: none;
+  transform: none;
+}
+.page-partners .simple-partner-card:hover .simple-partner-logo img { opacity: 1; filter: none; transform: scale(1.025); }
+.page-partners .simple-partner-content { display: flex; flex: 1; flex-direction: column; }
+.page-partners .partner-link-label {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  margin-top: auto;
+  padding-top: 1.15rem;
+  color: var(--accent);
+  font-size: .64rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.page-partners a.simple-partner-card:hover .partner-link-label { color: var(--accent-light); }
+@media (max-width: 575px) {
+  .page-partners .simple-partner-logo { min-height: 132px; }
+}

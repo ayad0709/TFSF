@@ -1,0 +1,29 @@
+TETOUAN FILM SCHOOL FESTIVAL — PARTNER PAGE EDITING GUIDE
+
+Partner cards are ordinary Bootstrap grid columns containing a linked .simple-partner-card. They remain directly editable in Bootstrap Studio.
+
+EDIT A PARTNER
+1. Open partners.html.
+2. Select the partner card.
+3. Replace the local image in assets/img/partners/ with a transparent SVG or PNG.
+4. Update the image src and descriptive alt text.
+5. Update the heading, description, and href.
+
+OPTIONAL WEBSITE LINK
+The full card is an <a> element. To link to a website, use:
+- href="https://partner.example/"
+- target="_blank"
+- rel="noopener noreferrer"
+- aria-label="Visit Partner Name website (opens in a new tab)"
+
+To make a card non-clickable, change the outer <a> to <article> and remove href, target, rel, and aria-label. The visual card classes can remain unchanged.
+
+LOGO BACKGROUNDS
+Most logos use the light logo stage. White or light marks can use:
+  data-logo-theme="dark"
+on the .simple-partner-card.
+
+FILES
+- partners.html: partner cards and links
+- assets/css/partners.css: card and logo-stage styling
+- assets/img/partners/: local logo files

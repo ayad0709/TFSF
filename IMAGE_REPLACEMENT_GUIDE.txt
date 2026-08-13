@@ -1,0 +1,83 @@
+IMAGE REPLACEMENT GUIDE
+
+The public pages intentionally keep the same Unsplash photography used by the preserved design. Bootstrap Studio can replace each image visually.
+
+RECOMMENDED PROCESS
+1. Select an image in Bootstrap Studio.
+2. Import your licensed local JPG/WebP asset.
+3. Replace the image source while preserving its alt text, class, width, and height.
+4. Export optimized WebP or AVIF versions where possible.
+5. Confirm that data-fallback still points to assets/img/image-fallback.svg.
+
+REMOTE IMAGE INVENTORY
+- about.html | Film set | https://images.unsplash.com/photo-1485846234645-a62644f84728?w=800&q=80
+- about.html | Team member | https://images.unsplash.com/photo-1560250097-0b93528c311a?w=300&q=80
+- about.html | Team member | https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=300&q=80
+- about.html | Team member | https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=300&q=80
+- about.html | Team member | https://images.unsplash.com/photo-1580489944761-15a19d654956?w=300&q=80
+- index.html | Cinema audience | https://images.unsplash.com/photo-1517604931442-710e8ed05e3c?w=800&q=80
+- index.html | Film still | https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=400&q=80
+- index.html | Film still | https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=400&q=80
+- index.html | Film still | https://images.unsplash.com/photo-1485846234645-a62644f84728?w=400&q=80
+- index.html | Film still | https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?w=400&q=80
+- index.html | Opening ceremony | https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?w=600&q=80
+- index.html | Workshop | https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&q=80
+- index.html | Closing ceremony | https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=600&q=80
+- index.html | Filmmaker | https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&q=80
+- index.html | Filmmaker | https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&q=80
+- index.html | Filmmaker | https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&q=80
+- jury.html | Jury | https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&q=80
+- jury.html | Jury | https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=300&q=80
+- jury.html | Jury | https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&q=80
+- jury.html | Jury | https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=300&q=80
+- jury.html | Student jury | https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=300&q=80
+- jury.html | Student jury | https://images.unsplash.com/photo-1517841905240-472988babdf9?w=300&q=80
+- jury.html | Student jury | https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=300&q=80
+- jury.html | Student jury | https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300&q=80
+- jury.html | Student jury | https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300&q=80
+- main.html | Cinema audience | https://images.unsplash.com/photo-1517604931442-710e8ed05e3c?w=800&q=80
+- main.html | Film still | https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=400&q=80
+- main.html | Film still | https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=400&q=80
+- main.html | Film still | https://images.unsplash.com/photo-1485846234645-a62644f84728?w=400&q=80
+- main.html | Film still | https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?w=400&q=80
+- main.html | Opening ceremony | https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?w=600&q=80
+- main.html | Workshop | https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&q=80
+- main.html | Closing ceremony | https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=600&q=80
+- main.html | Filmmaker | https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&q=80
+- main.html | Filmmaker | https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&q=80
+- main.html | Filmmaker | https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&q=80
+- program.html | Masterclass | https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?w=600&q=80
+- program.html | Masterclass | https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=600&q=80
+- program.html | Masterclass | https://images.unsplash.com/photo-1535016120720-40c6874c3b13?w=600&q=80
+- program.html | Concert | https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=600&q=80
+- program.html | Panel | https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&q=80
+- program.html | Outdoor screening | https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=600&q=80
+- program.html | Networking | https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?w=600&q=80
+- selections.html | Still from The Last Fisherman | https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=400&q=80
+- selections.html | Still from Echoes of Tangier | https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=400&q=80
+- selections.html | Still from Letters Never Sent | https://images.unsplash.com/photo-1485846234645-a62644f84728?w=400&q=80
+- selections.html | Still from Blue Medina | https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?w=400&q=80
+- selections.html | Still from Sahara Dreams | https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?w=400&q=80
+- selections.html | Still from The Station | https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?w=400&q=80
+- selections.html | Still from Paper Boats | https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=400&q=80
+- selections.html | Still from Cinema Paradiso | https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=400&q=80
+- workshops.html | Cinematography | https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?w=600&q=80
+- workshops.html | Documentary | https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=600&q=80
+- workshops.html | Sound | https://images.unsplash.com/photo-1535016120720-40c6874c3b13?w=600&q=80
+
+PARTNER LOGOS (partners.html)
+----------------------------
+Partner cards use local SVG placeholders in assets/img/partners/.
+In Bootstrap Studio, select the image inside a partner card and replace its source with the confirmed partner logo.
+Recommended source format: SVG or transparent PNG. Recommended canvas ratio: approximately 3:1.
+Keep the image alt text synchronized with the partner name. Card names and descriptions are normal editable text elements.
+The page-specific styling is in assets/css/partners.css.
+
+
+PARTNERS PAGE LOGOS
+-------------------
+The partner cards in partners.html use files from assets/img/partners/.
+Recommended replacement format: transparent SVG or PNG, horizontal orientation, about 320 x 120 px.
+Keep the existing filenames to replace logos without editing HTML, or choose a new image directly in Bootstrap Studio.
+Use object-fit: contain and avoid logos with large built-in margins.
+The four principal partner cards use a larger horizontal layout; all other partner cards share the same reusable structure.

@@ -1,0 +1,15 @@
+INTERNAL PAGE BANNER GUIDE
+==========================
+
+The public internal pages use a clean, text-led cinematic banner.
+
+The banner intentionally contains no decorative picture, disc, CD, film reel, or framed graphic.
+
+Editable elements in Bootstrap Studio:
+- Breadcrumb
+- Section label
+- Page title
+- Introductory paragraph
+- Page-specific body class and accent variables in assets/css/internal-banners.css
+
+The homepage hero is unchanged.

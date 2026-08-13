@@ -1,0 +1,143 @@
+
+2026-08-05 — DOC'S TETOUAN SELECTION CATEGORY
+- Added Doc's Tetouan as the second programme category in selections.html.
+- Added four editable documentary competition cards for students from Tetouan.
+- Preserved the existing six-button category bar; no search interface was added.
+- Included Doc's Tetouan titles in the existing Competition, Documentary, and Saved interactions.
+- Renumbered Panorama Discoveries as programme 03 and its cards as 13–20.
+
+UPDATE — Program controls simplified
+- Removed calendar export controls and related code from program.html.
+
+SELECTION FILTER UPDATE
+- Kept All films, Competition, Panorama, Documentary, and Fiction.
+- Added a Saved filter with an inline live badge count.
+- Removed the film search field.
+- Removed separate films-shown and saved-films counters.
+
+PRO PLUS IMPROVEMENTS
+- Preserved the existing dark cinematic and gold visual identity.
+- Consolidated site behavior into one editable assets/js/site.js file.
+- Added a Bootstrap Studio component library and starter page.
+- Added static active navigation and exposed Learning Resources in all navigation modes.
+- Added responsive image srcset metadata while preserving the same photography.
+- Added stronger no-JavaScript behavior and mobile navigation containment.
+- Added keyboard navigation for desktop dropdown menus.
+- Added program search, type filters, empty states, and print-friendly schedule output.
+- Added saved-film controls and an accessible film details dialog.
+- Added form hints, autocomplete, honeypot fields, integration events, and documentation.
+- Added copy controls for contact details.
+- Added editor, design-system, image replacement, and form integration guides.
+- Added print, mobile, modal, accessibility, and focus refinements.
+
+Program page refinement
+- Kept the five Full Schedule navigation items: Opening Day, Competition Screenings, Masterclasses & Workshops, Special Events, and Closing Day.
+- Removed the schedule search field, category filter chips, result counter, empty-state panel, and Print Program button.
+
+Partners card upgrade
+---------------------
+- Rebuilt partners.html with responsive, Bootstrap Studio-editable partner cards.
+- Added 19 local SVG logo placeholders in assets/img/partners/.
+- Added partner names, categories, and concise descriptions.
+- Added a stronger partnership benefits and contact section.
+- Added page-specific assets/css/partners.css so other pages remain unchanged.
+- Expanded IMAGE_REPLACEMENT_GUIDE.txt with partner-logo instructions.
+
+PARTNERS PAGE PREMIUM REDESIGN
+------------------------------
+- Rebuilt partners.html with a clearer professional hierarchy.
+- Added four large principal-partner cards.
+- Organized the remaining partner cards into cultural, industry, and media groups.
+- Added consistent logo areas, partner descriptions, and support-focus details.
+- Added a partnership overview and a structured partnership call-to-action.
+- Reworked all 19 local SVG logo placeholders for cleaner card presentation.
+- Added PARTNERS_PAGE_EDITING_GUIDE.txt for Bootstrap Studio users.
+- Preserved the existing festival visual identity and all other project pages.
+
+Partners page simplification
+- Replaced the complex premium partner directory with a clean uniform card layout.
+- Kept 19 partner logo cards organized into four straightforward categories.
+- Removed statistics, featured-card hierarchy, numbered groups, contribution rows, and the multi-panel sponsorship block.
+- Added a compact partnership call-to-action.
+- Rewrote partners.css as a smaller page-specific stylesheet.
+
+SITE-WIDE LOGO TEXT UPDATE
+- Expanded every header and footer logo from “Tetouan Film” to “Tetouan Film School Festival”.
+- Added responsive logo-name handling for tablet and small mobile widths.
+- Added accessible home labels to all logo links.
+
+- Added the same gold hover glow used by the “What Filmmakers Say” cards to all partner cards.
+
+Partner card refinement
+- Added framed logo panels and cleaner card spacing.
+- Added a subtle top gold accent and improved glow depth.
+- Improved logo scaling, typography balance, and mobile spacing.
+- Preserved the existing partner categories, content, and site design.
+
+- Rebuilt all nine internal page banners as a consistent cinematic, Bootstrap Studio-editable component.
+- Added responsive film-frame motifs, clearer title hierarchy, subtle page atmospheres, and reduced-motion support.
+
+Banner refinement
+-----------------
+- Removed all circular/CD-like and film-frame decorative graphics from internal page banners.
+- Converted the banners to a cleaner text-led composition.
+- Preserved typography, breadcrumbs, page-specific atmosphere, spacing, and responsive behavior.
+
+Partner card refinement
+-----------------------
+- Reworked partner cards into a cleaner two-zone logo/content composition.
+- Improved logo scale, spacing, card alignment, and typography.
+- Added a restrained testimonial-inspired gold hover glow.
+- Improved touch-device logo visibility and reduced-motion support.
+- Kept all partner names, descriptions, and logos directly editable in Bootstrap Studio.
+
+Latest update:
+- Partner card hover and focus glow now matches the “What Filmmakers Say” testimonial cards.
+
+Schedule update — August 2, 2026:
+- Festival countdown now targets December 7, 2026.
+- Festival dates shown on the homepage are December 7-11, 2026.
+- Competition Screenings now span four days: December 8, 9, 10, and 11.
+- Program and workshop dates were aligned to the December festival week.
+
+Partner card reference update:
+- Applied the partner-card design from the user-supplied refined reference project.
+- Preserved the December 7–11, 2026 schedule and four competition days.
+- No other page structure or site design was changed.
+
+- Selections page rebuilt with complete Competition and Panorama film grids, the six-button category bar, saved-film filtering, richer cards, spotlights, and an enhanced modal.
+- Festival footer year aligned to 2026 and the removed “Made with passion” line cleaned from all HTML pages.
+
+2026-08-05 — Schedule, partner, and mobile-navigation upgrade
+- Rebuilt program.html as an five-day schedule for December 7–11, 2026.
+- Added native expandable event details with venue and accessibility information.
+- Added live “Now showing”, “Happening now”, and “Next screening” states using local date/time data.
+- Added clear sticky day navigation and active-day feedback.
+- Removed the obsolete programme search/filter JavaScript; no search interface was added.
+- Replaced partner placeholder references with local SVG/PNG logo assets.
+- Added optional external links to every partner card and visible keyboard focus states.
+- Replaced the temporary “Festival Network” card with Festhome.
+- Upgraded the mobile menu across all pages while preserving the original desktop header.
+- Added current-page indication, grouped links, focus trapping, focus restoration, Escape/backdrop closing, and arrow-key navigation.
+- Added PROGRAM_PAGE_EDITING_GUIDE.txt and refreshed PARTNERS_PAGE_EDITING_GUIDE.txt.
+2026-08-05
+- Added the Doc’s Tetouan category button to the selections filter bar between Competition and Panorama.
+
+2026-08-05 — Venue consistency update
+- Assigned every screening/projection to Cinéma Espagnol.
+- Assigned all other activities to Cultural Center Iklyle.
+- Added Cultural Center Iklyle to Cultural Partners with a local SVG logo and official Foundation link.
+
+
+FESTIVAL DATE CORRECTION — 2026-08-05
+- Corrected the official festival dates to December 7–11, 2026 across all pages and metadata.
+- Reduced the full schedule navigation and content to five days.
+- Moved the Awards Ceremony & Closing to Friday, December 11 at 19:00.
+- Updated programme live-status logic and five-day navigation styling.
+
+2026-08-05 — Festival archive added
+- Added archive.html with previous editions organized by year.
+- Added archive modules for selections, winners, juries, posters, statistics, and photographs.
+- Added Festival Archive to desktop, mobile, and footer navigation.
+- Added dedicated archive CSS, JavaScript, editable poster assets, sitemap entry, and editing guide.
+- Preserved Bootstrap Studio compatibility and the no-search-interface requirement.

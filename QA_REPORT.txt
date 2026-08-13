@@ -1,0 +1,65 @@
+TFSF PRO PLUS QA REPORT
+Generated: 2026-08-01T18:27:06
+Files: 34
+Uncompressed bytes: 719701
+HTML pages checked: 14
+Errors: 0
+
+No structural errors detected.
+
+PAGE SUMMARY
+404.html: 4 IDs, 41 links, 0 images, 0 forms
+about.html: 9 IDs, 40 links, 5 images, 0 forms
+component-library.html: 7 IDs, 44 links, 2 images, 0 forms
+contact.html: 21 IDs, 41 links, 0 images, 1 forms
+index.html: 15 IDs, 47 links, 11 images, 1 forms
+jury.html: 7 IDs, 40 links, 9 images, 0 forms
+main.html: 15 IDs, 47 links, 11 images, 1 forms
+partners.html: 6 IDs, 41 links, 0 images, 0 forms
+program.html: 14 IDs, 45 links, 7 images, 0 forms
+resources.html: 9 IDs, 41 links, 0 images, 0 forms
+selections.html: 13 IDs, 40 links, 9 images, 0 forms
+starter-page.html: 4 IDs, 40 links, 0 images, 0 forms
+submit.html: 28 IDs, 42 links, 0 images, 1 forms
+workshops.html: 16 IDs, 46 links, 3 images, 1 forms
+
+Partners page validation
+------------------------
+- 4 partner tiers found.
+- 19 partner cards found.
+- 19 local partner logo assets resolved.
+- partners.css parsed with balanced declaration blocks.
+- All project HTML links and local image/script/stylesheet references resolved.
+- No duplicate IDs found across the 14 HTML pages.
+
+Banner QA — 2026-08-02
+-----------------------
+- Nine internal page banners upgraded and structurally validated.
+- Landing pages index.html and main.html verified byte-identical to the baseline.
+- Internal links, local assets, duplicate IDs, CSS parsing, and JavaScript syntax validated.
+- Existing program, selection, partner-card, logo, and no-calendar changes preserved.
+
+PARTNER CARD REFINEMENT QA
+==========================
+- Verified 14 HTML pages.
+- Verified 19 partner cards and 19 local partner logo assets.
+- Verified every card contains a logo, partner name, and description.
+- Verified all internal asset paths and page links resolve.
+- Verified there are no duplicate HTML IDs.
+- Verified partners.css has balanced rule blocks.
+- Verified all JavaScript files pass Node syntax checks.
+- Confirmed the change is isolated to partner-card presentation and editing documentation.
+
+QA UPDATE — AUGUST 5, 2026
+- Confirmed the original desktop header DOM is unchanged across all 14 HTML pages.
+- Confirmed the upgraded mobile menu is present across all 14 HTML pages.
+- Confirmed one active-page marker on each primary page.
+- Confirmed program.html contains 8 dated sections and 30 native expandable event cards.
+- Confirmed every program event contains venue and accessibility details.
+- Confirmed pre-festival logic marks one “Next screening” and one active day.
+- Confirmed mobile focus enters the active page, arrow keys move between links, Escape closes the menu, focus returns to the toggle, and main/footer inert states are cleared.
+- Confirmed 19 partner cards use local logo files and valid optional website links.
+- Confirmed partner PNG files include transparency and temporary placeholder logo references are removed.
+- Confirmed all local image, stylesheet, and script references resolve.
+- Confirmed site.js, program.js, and selections.js pass Node syntax checks.
+- Confirmed the programme has no search or filter interface.
